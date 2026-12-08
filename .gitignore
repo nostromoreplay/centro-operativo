@@ -1,0 +1,10 @@
+# Ignorar todo en el repositorio por defecto
+/*
+
+# Mantener únicamente la aplicación, la guía README, este archivo y GitHub Pages
+!/app.html
+!/README.md
+!/.gitignore
+!/.github/
+!/.github/workflows/
+!/.github/**
